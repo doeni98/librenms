@@ -44,3 +44,10 @@ modules:
           value: RNX-UPDU-MIB::upduMeterUrms
           descr: RNX-UPDU-MIB::upduMeterSystemName
           divisor: 1000
+    power_consumed:
+      data:
+        - oid: RNX-UPDU-MIB::upduMeterTable
+          num_oid: '.1.3.6.1.4.1.55108.1.3.1.1.4.{{ $index }}'
+          value: RNX-UPDU-MIB::upduMeterEnergyP
+          descr: RNX-UPDU-MIB::upduMeterSystemName
+          divisor: 1000
